@@ -1,0 +1,33 @@
+{
+  "projects": [
+    {
+      "title": "زیرساخت دیتاسنتر و مجازی‌سازی",
+      "category": "Server & Virtualization",
+      "description": "طراحی و نگهداری سرویس‌های سروری و محیط‌های VMware ESXi، همراه با راهکارهای پشتیبان‌گیری Veeam.",
+      "technologies": [
+        "VMware ESXi",
+        "Windows Server",
+        "Veeam"
+      ]
+    },
+    {
+      "title": "پایش و مانیتورینگ شبکه",
+      "category": "Monitoring",
+      "description": "پایش زیرساخت و سرویس‌ها با Zabbix و تعریف دید عملیاتی برای رخدادها و ظرفیت شبکه.",
+      "technologies": [
+        "Zabbix",
+        "Networking"
+      ]
+    },
+    {
+      "title": "اتوماسیون عملیات IT",
+      "category": "Automation",
+      "description": "خودکارسازی کارهای تکراری مدیریتی با اسکریپت‌نویسی PowerShell و Bash.",
+      "technologies": [
+        "PowerShell",
+        "Bash",
+        "DevOps"
+      ]
+    }
+  ]
+}
